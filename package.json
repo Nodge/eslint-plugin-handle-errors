@@ -61,19 +61,19 @@
     },
     "devDependencies": {
         "@changesets/changelog-github": "1.0.0",
-        "@changesets/cli": "3.0.1",
+        "@changesets/cli": "3.2.0",
         "@eslint/js": "10.0.1",
         "@types/estree": "1.0.9",
         "dedent": "1.7.2",
-        "eslint": "10.9.1",
+        "eslint": "10.17.0",
         "eslint-doc-generator": "3.7.1",
         "eslint-plugin-eslint-plugin": "7.6.2",
         "lefthook": "2.1.12",
         "prettier": "3.9.6",
         "tsdown": "0.22.14",
         "typescript": "6.0.3",
-        "typescript-eslint": "8.68.0",
-        "vitest": "4.1.11"
+        "typescript-eslint": "8.76.0",
+        "vitest": "4.1.12"
     },
     "peerDependencies": {
         "eslint": ">=9"
